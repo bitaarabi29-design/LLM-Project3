@@ -1,0 +1,143 @@
+[server]
+enableStaticServing = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# "viewer" keeps the theme switch (System / Light / Dark), Rerun, Print and Record screen in the ⋮ menu,
+# and hides the Deploy button and the developer options. Use "developer" while editing the app.
+toolbarMode = "viewer"
+
+# ---- shared by both themes
+[theme]
+showWidgetBorder = true
+baseRadius = "0.8rem"
+buttonRadius = "0.7rem"
+font = "UI, sans-serif"
+headingFont = "UI, sans-serif"
+headingFontWeights = [900, 800, 700, 700, 600, 600]
+baseFontSize = 15
+codeFontSize = "0.82rem"
+chartCategoricalColors = ["#ff8a3d", "#38bdf8", "#34d399", "#f43f5e", "#a78bfa", "#fcd34d", "#5eead4", "#f472b6"]
+
+# ---- dark (the original look)
+[theme.dark]
+primaryColor = "#ff8a3d"
+backgroundColor = "#0b0710"
+secondaryBackgroundColor = "#181020"
+textColor = "#f4eef5"
+linkColor = "#7dd3fc"
+borderColor = "#2c2035"
+dataframeBorderColor = "#2c2035"
+dataframeHeaderBackgroundColor = "#181020"
+codeBackgroundColor = "#120b17"
+redColor = "#f43f5e"
+greenColor = "#34d399"
+blueColor = "#38bdf8"
+orangeColor = "#fcd34d"
+yellowColor = "#ff8a3d"
+violetColor = "#a78bfa"
+grayColor = "#a596af"
+
+[theme.dark.sidebar]
+backgroundColor = "#0d0813"
+secondaryBackgroundColor = "#181020"
+borderColor = "#231829"
+
+# ---- light
+[theme.light]
+primaryColor = "#e0601a"
+backgroundColor = "#f7f3f1"
+secondaryBackgroundColor = "#f1e9e4"
+textColor = "#1e1421"
+linkColor = "#0369a1"
+borderColor = "#e6dcd6"
+dataframeBorderColor = "#e8dfda"
+dataframeHeaderBackgroundColor = "#f3ece8"
+codeBackgroundColor = "#f3ece8"
+redColor = "#e11d48"
+greenColor = "#059669"
+blueColor = "#0284c7"
+orangeColor = "#ea580c"
+yellowColor = "#d97706"
+violetColor = "#7c3aed"
+grayColor = "#7a6a85"
+
+[theme.light.sidebar]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f4f9"
+borderColor = "#ebe2dd"
+
+[[theme.fontFaces]]
+family = "UI"
+url = "app/static/inter-400.woff2"
+weight = "400"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2190-21FF, U+2212, U+2215, U+2605-2606, U+00D7"
+
+[[theme.fontFaces]]
+family = "UI"
+url = "app/static/inter-500.woff2"
+weight = "500"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2190-21FF, U+2212, U+2215, U+2605-2606, U+00D7"
+
+[[theme.fontFaces]]
+family = "UI"
+url = "app/static/inter-600.woff2"
+weight = "600"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2190-21FF, U+2212, U+2215, U+2605-2606, U+00D7"
+
+[[theme.fontFaces]]
+family = "UI"
+url = "app/static/inter-700.woff2"
+weight = "700"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2190-21FF, U+2212, U+2215, U+2605-2606, U+00D7"
+
+[[theme.fontFaces]]
+family = "UI"
+url = "app/static/inter-800.woff2"
+weight = "800"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2190-21FF, U+2212, U+2215, U+2605-2606, U+00D7"
+
+[[theme.fontFaces]]
+family = "UI"
+url = "app/static/inter-900.woff2"
+weight = "900"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2190-21FF, U+2212, U+2215, U+2605-2606, U+00D7"
+
+[[theme.fontFaces]]
+family = "UI"
+url = "app/static/vazirmatn-arabic-400-normal.woff2"
+weight = "400"
+unicodeRange = "U+0600-06FF, U+0750-077F, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFC"
+
+[[theme.fontFaces]]
+family = "UI"
+url = "app/static/vazirmatn-arabic-500-normal.woff2"
+weight = "500"
+unicodeRange = "U+0600-06FF, U+0750-077F, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFC"
+
+[[theme.fontFaces]]
+family = "UI"
+url = "app/static/vazirmatn-arabic-500-normal.woff2"
+weight = "600"
+unicodeRange = "U+0600-06FF, U+0750-077F, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFC"
+
+[[theme.fontFaces]]
+family = "UI"
+url = "app/static/vazirmatn-arabic-700-normal.woff2"
+weight = "700"
+unicodeRange = "U+0600-06FF, U+0750-077F, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFC"
+
+[[theme.fontFaces]]
+family = "UI"
+url = "app/static/vazirmatn-arabic-900-normal.woff2"
+weight = "800"
+unicodeRange = "U+0600-06FF, U+0750-077F, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFC"
+
+[[theme.fontFaces]]
+family = "UI"
+url = "app/static/vazirmatn-arabic-900-normal.woff2"
+weight = "900"
+unicodeRange = "U+0600-06FF, U+0750-077F, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFC"

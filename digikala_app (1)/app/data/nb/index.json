@@ -1,0 +1,18 @@
+{
+ "01_products_preprocessing": "Digikala Products — Preprocessing",
+ "02_comments_preprocessing": "Digikala Comments — Preprocessing",
+ "03_eda": "Digikala — Exploratory Data Analysis",
+ "04_item_scores": "Item Scores — Ratings With Few Votes",
+ "05_recommendation_data": "Recommendation Status — Data & Split",
+ "06_recommendation_baselines": "Recommendation Status — Baselines",
+ "07_recommendation_transformers": "Recommendation Status — Fine-tuned Persian Transformers",
+ "08_recommendation_evaluation": "Recommendation Status — Final Evaluation",
+ "09_recommendation_llm": "Recommendation Status — Asking an LLM",
+ "10_assistant_data": "Shopping Assistant — Data",
+ "11_assistant_vectors": "Shopping Assistant — Semantic Search Vectors",
+ "12_assistant_search": "Shopping Assistant — Product Search",
+ "13_assistant_reviews": "Shopping Assistant — Answers From Comments",
+ "14_assistant_compare": "Shopping Assistant — Comparing Products",
+ "15_assistant_manager": "Shopping Assistant — Analysis for Category Managers",
+ "16_assistant_conversation": "Shopping Assistant — Conversation Layer"
+}
